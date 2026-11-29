@@ -1157,6 +1157,11 @@
   id: shortpi
   description: "Quick Pi clips and YouTube Shorts."
   videos:
+    - id: YTDif5zWpLA
+      title: "Pi Coding Agent Adds Decision Models: Big Model, Small Model, Judge"
+      channel: TURYON Signals
+      duration: "0:43"
+      published: "2026-11-28"
     - id: iAQq0MndX9c
       title: "Pi can run from your phone!"
       channel: DevOps Toolbox
