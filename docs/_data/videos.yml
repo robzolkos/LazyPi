@@ -322,6 +322,11 @@
   id: advanced
   description: "Deep dives into advanced Pi workflows and techniques."
   videos:
+    - id: 6Fhjl5-_EdE
+      title: "Make Your AI Agent Indestructible in 5 Steps"
+      channel: Decoding AI
+      duration: "24:05"
+      published: "2026-11-27"
     - id: oxhAfqM6XaA
       title: "Bonsai 2.5 27B on a 16 GB GPU: 4x Faster Than Qwen 3.8 Q4"
       channel: Zero to MVP
