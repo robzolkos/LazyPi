@@ -322,6 +322,16 @@
   id: advanced
   description: "Deep dives into advanced Pi workflows and techniques."
   videos:
+    - id: nGnCwFPVKWo
+      title: "Local Coding Agent Setup: Pi Agent + Ornit 1.5 35B at 40 t/s on 8GB VRAM (RTX 5070)"
+      channel: Code with Nevyan
+      duration: "2:46"
+      published: "2026-11-29"
+    - id: MnkkP1hblK4
+      title: "Give Claude Code and Pi a sandbox: kagent sandbox templates on Agent Substrate"
+      channel: Sebastian Maniak
+      duration: "6:34"
+      published: "2026-11-27"
     - id: 6Fhjl5-_EdE
       title: "Make Your AI Agent Indestructible in 5 Steps"
       channel: Decoding AI
