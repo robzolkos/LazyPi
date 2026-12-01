@@ -322,6 +322,21 @@
   id: advanced
   description: "Deep dives into advanced Pi workflows and techniques."
   videos:
+    - id: nGnCwFPVKWo
+      title: "Local Coding Agent Setup: Pi Agent + Ornit 1.5 35B at 40 t/s on 8GB VRAM (RTX 5070)"
+      channel: Code with Nevyan
+      duration: "2:46"
+      published: "2026-11-29"
+    - id: MnkkP1hblK4
+      title: "Give Claude Code and Pi a sandbox: kagent sandbox templates on Agent Substrate"
+      channel: Sebastian Maniak
+      duration: "6:34"
+      published: "2026-11-27"
+    - id: 6Fhjl5-_EdE
+      title: "Make Your AI Agent Indestructible in 5 Steps"
+      channel: Decoding AI
+      duration: "24:05"
+      published: "2026-11-27"
     - id: oxhAfqM6XaA
       title: "Bonsai 2.5 27B on a 16 GB GPU: 4x Faster Than Qwen 3.8 Q4"
       channel: Zero to MVP
@@ -337,11 +352,31 @@
       channel: Execute Automation
       duration: "12:44"
       published: "2026-11-25"
+    - id: EpSyB_pUKjA
+      title: "PI agent connecting Telegram (video: 6)"
+      channel: Michael Provenzano
+      duration: "2:50"
+      published: "2026-11-24"
+    - id: bb_CUeMwaIk
+      title: "Claude Code vs. OpenCode: Welcher lokale Agent gewinnt?"
+      channel: Rion Weyler
+      duration: "16:37"
+      published: "2026-11-24"
     - id: 4NzM2hcWp1s
       title: "Harness Adapters: Train Your Model for Any Coding Agent"
       channel: Prompt Engineering
       duration: "11:37"
       published: "2026-11-24"
+    - id: sXkgVSgpCHA
+      title: "Pi agent network analysis skill (video: 3)"
+      channel: Michael Provenzano
+      duration: "8:47"
+      published: "2026-11-22"
+    - id: aGUmHnJWyYs
+      title: "pi vs opencode: Which Coding Agent Wins?"
+      channel: ZCODER
+      duration: "2:52"
+      published: "2026-11-21"
     - id: 2Q1XFIXLsE4
       title: "Pi Web Tutorial: Run the Pi Coding Agent in Your Browser, Step by Step (Free Local Model)"
       channel: Tech On Cue
@@ -1137,6 +1172,11 @@
   id: shortpi
   description: "Quick Pi clips and YouTube Shorts."
   videos:
+    - id: YTDif5zWpLA
+      title: "Pi Coding Agent Adds Decision Models: Big Model, Small Model, Judge"
+      channel: TURYON Signals
+      duration: "0:43"
+      published: "2026-11-28"
     - id: iAQq0MndX9c
       title: "Pi can run from your phone!"
       channel: DevOps Toolbox
