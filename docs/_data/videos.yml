@@ -322,6 +322,11 @@
   id: advanced
   description: "Deep dives into advanced Pi workflows and techniques."
   videos:
+    - id: r04iG6p_cqU
+      title: "Inkling 2 Mini: pi + LoRA vs OpenCode & DeepSeek Harness"
+      channel: Alex
+      duration: "15:20"
+      published: "2026-12-02"
     - id: nGnCwFPVKWo
       title: "Local Coding Agent Setup: Pi Agent + Ornit 1.5 35B at 40 t/s on 8GB VRAM (RTX 5070)"
       channel: Code with Nevyan
