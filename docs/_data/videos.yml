@@ -327,6 +327,11 @@
       channel: Alex
       duration: "15:20"
       published: "2026-12-02"
+    - id: bFfme-KwVWY
+      title: "IA locale : tu attends peut-être 2 fois trop longtemps (et ce n'est pas le modèle)"
+      channel: OPENSOURCE LAB
+      duration: "6:22"
+      published: "2026-12-01"
     - id: nGnCwFPVKWo
       title: "Local Coding Agent Setup: Pi Agent + Ornit 1.5 35B at 40 t/s on 8GB VRAM (RTX 5070)"
       channel: Code with Nevyan
