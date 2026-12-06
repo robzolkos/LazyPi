@@ -322,6 +322,11 @@
   id: advanced
   description: "Deep dives into advanced Pi workflows and techniques."
   videos:
+    - id: VkAHqcvBNY4
+      title: "sandpi: one-command simple podman sandbox for coding agents like Pi"
+      channel: Bartosz Gladecki
+      duration: "6:28"
+      published: "2026-12-02"
     - id: r04iG6p_cqU
       title: "Inkling 2 Mini: pi + LoRA vs OpenCode & DeepSeek Harness"
       channel: Alex
