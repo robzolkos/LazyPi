@@ -1047,6 +1047,11 @@
   id: slice
   description: "Talks, interviews, and discussions about Pi from the creator and community."
   videos:
+    - id: 2Oky4WfgFUU
+      title: "#1 AI Coding Graz Meetup recorded Live @ Dynatrace!"
+      channel: AI Coding Graz
+      duration: "1:41:05"
+      published: "2026-12-02"
     - id: EreOxs9Vvrg
       title: "Pi Durable - Mario Zechner"
       channel: Vienna AI Engineering
