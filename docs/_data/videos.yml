@@ -252,6 +252,11 @@
   id: fullcourse
   description: "Extended videos showing it all."
   videos:
+    - id: YULBVQeH8LY
+      title: "Curso de Pi desde cero: Ingeniería agéntica con Pi"
+      channel: HolaMundo
+      duration: "1:34:23"
+      published: "2026-12-09"
     - id: 5MTzSVKOBYc
       title: "Boosting your geocomputation workflow using Pi coding agent (Leandro Parente)"
       channel: OpenGeoHub Foundation Official Channel
@@ -322,11 +327,51 @@
   id: advanced
   description: "Deep dives into advanced Pi workflows and techniques."
   videos:
+    - id: BHcBIg1JiJU
+      title: "Pi Extensions: 6 That Save Me Hours (5 Billion Tokens to Learn)"
+      channel: Adam Gardner
+      duration: "17:53"
+      published: "2026-12-10"
+    - id: lXzfsezwRCs
+      title: "Qwen4 en Pi Agent 🚀 el INCREÍBLE resultado de usar IA LOCAL"
+      channel: Nichonauta
+      duration: "18:57"
+      published: "2026-12-10"
+    - id: Y69yk8rQMQs
+      title: "Free Local AI Coding Agent on an 8GB Laptop GPU (No Cloud, $0)"
+      channel: SilverStackSoftware
+      duration: "4:19"
+      published: "2026-12-09"
+    - id: hai7xucCl3c
+      title: "Run Local AI Agents Safely in a Docker Sandbox (Hands-On Setup), pi agent, herdr, github."
+      channel: SimpleDoers
+      duration: "19:00"
+      published: "2026-12-07"
+    - id: v7SgmcWaGu0
+      title: "Agent loop senza plugin o estensioni | Tutorial Qwen4 35B A3B"
+      channel: Alessio Garau
+      duration: "27:30"
+      published: "2026-12-07"
+    - id: 3_aBFOCBn8U
+      title: "pi extensions are awesome"
+      channel: marimo
+      duration: "6:45"
+      published: "2026-12-06"
+    - id: VkAHqcvBNY4
+      title: "sandpi: one-command simple podman sandbox for coding agents like Pi"
+      channel: Bartosz Gladecki
+      duration: "6:28"
+      published: "2026-12-02"
     - id: r04iG6p_cqU
       title: "Inkling 2 Mini: pi + LoRA vs OpenCode & DeepSeek Harness"
       channel: Alex
       duration: "15:20"
       published: "2026-12-02"
+    - id: yyciUvMui84
+      title: "El fin de las noticias basura: Mi agente de IA local hace el trabajo sucio"
+      channel: tuxevil
+      duration: "15:26"
+      published: "2026-12-01"
     - id: nGnCwFPVKWo
       title: "Local Coding Agent Setup: Pi Agent + Ornit 1.5 35B at 40 t/s on 8GB VRAM (RTX 5070)"
       channel: Code with Nevyan
@@ -1027,6 +1072,11 @@
   id: slice
   description: "Talks, interviews, and discussions about Pi from the creator and community."
   videos:
+    - id: 2Oky4WfgFUU
+      title: "#1 AI Coding Graz Meetup recorded Live @ Dynatrace!"
+      channel: AI Coding Graz
+      duration: "1:41:05"
+      published: "2026-12-02"
     - id: EreOxs9Vvrg
       title: "Pi Durable - Mario Zechner"
       channel: Vienna AI Engineering
