@@ -327,6 +327,11 @@
   id: advanced
   description: "Deep dives into advanced Pi workflows and techniques."
   videos:
+    - id: wo7ao8woM2M
+      title: "Build iOS apps with Pi and Tuist Sandboxes"
+      channel: Tuist
+      duration: "5:11"
+      published: "2026-12-12"
     - id: BHcBIg1JiJU
       title: "Pi Extensions: 6 That Save Me Hours (5 Billion Tokens to Learn)"
       channel: Adam Gardner
